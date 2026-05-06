@@ -1,0 +1,5 @@
+application_id,job_id,candidate_id,application_date,status
+1001,1,201,'2023-01-20','Submitted'
+1002,2,203,'2023-02-15','Interview'
+1003,3,202,'2023-03-10','Rejected'
+1004,1,203,'2023-04-05','Submitted'

@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,position,department,hourly_rate,weekly_hours,hire_date
+PT2001,Daniel,Harris,Marketing Assistant,Marketing,22.5,20,4/5/2022
+PT2002,Patricia,Moore,Junior Developer,IT,28,25,7/15/2022
+PT2003,Christopher,Clark,HR Assistant,HR,19.75,15,1/10/2023
+PT2004,Amanda,White,Accounting Clerk,Finance,21,18,9/22/2022
+PT2005,Kevin,Lewis,Sales Associate,Sales,20.5,30,2/28/2023
+PT2006,Jessica,Walker,Office Assistant,Operations,18.5,12,11/5/2022
+PT2007,Matthew,Hall,IT Support,IT,24,20,8/12/2022
+PT2008,Stephanie,Allen,Social Media Intern,Marketing,17.25,10,3/15/2023
+PT2009,Ryan,Young,Data Entry Clerk,Finance,19,15,12/1/2022
+PT2010,Megan,King,Customer Service Rep,Support,20,25,6/20/2022

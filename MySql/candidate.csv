@@ -1,0 +1,4 @@
+candidate_id,name,email,phone,skills,years_experience
+201,'John Smith','john@email.com','555-1234','SQL, Python, Excel',3
+202,'Emma Davis','emma@email.com','555-5678','Marketing, SEO, Analytics',5
+203,'Alex Lee','alex@email.com','555-9012','Java, JavaScript, React',2

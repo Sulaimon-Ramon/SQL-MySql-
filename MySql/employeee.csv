@@ -1,0 +1,5 @@
+company_id,company_name,industry,employee_count,hq_location
+101,'TechCorp','Technology',5000,'New York, NY'
+102,'DataSystems','IT Services',1200,'San Francisco, CA'
+103,'MarketGuru','Marketing',800,'Chicago, IL'
+104,'RetailPlus','Retail',3000,'Austin, TX'

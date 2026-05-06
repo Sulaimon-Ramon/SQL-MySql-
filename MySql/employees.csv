@@ -1,0 +1,21 @@
+employee_id,first_name,last_name,email,position,department_id,hire_date,salary_type,compensation,employment_status
+FT1001,James,Wilson,j.wilson@company.com,Marketing Manager,D20,2020-05-15,salary,75000.00,full-time
+FT1002,Sarah,Johnson,s.johnson@company.com,Senior Developer,D40,2019-11-20,salary,92000.00,full-time
+FT1003,Michael,Brown,m.brown@company.com,HR Specialist,D60,2021-03-10,salary,68000.00,full-time
+FT1004,Emily,Davis,e.davis@company.com,Accountant,D50,2020-08-22,salary,72000.00,full-time
+FT1005,David,Lee,d.lee@company.com,Sales Director,D30,2018-06-05,salary,88000.00,full-time
+FT1006,Jennifer,Martinez,j.martinez@company.com,Operations Manager,D70,2021-01-12,salary,78000.00,full-time
+FT1007,Robert,Garcia,r.garcia@company.com,IT Manager,D40,2019-09-30,salary,95000.00,full-time
+FT1008,Maria,Rodriguez,m.rodriguez@company.com,Content Strategist,D20,2022-02-18,salary,65000.00,full-time
+FT1009,Thomas,Anderson,t.anderson@company.com,Financial Analyst,D50,2021-07-25,salary,71000.00,full-time
+FT1010,Lisa,Thompson,l.thompson@company.com,Customer Service Manager,D80,2020-10-14,salary,69000.00,full-time
+PT2001,Daniel,Harris,d.harris@company.com,Marketing Assistant,D20,2022-04-15,hourly,22.50,part-time
+PT2002,Patricia,Moore,p.moore@company.com,Junior Developer,D40,2022-07-15,hourly,28.00,part-time
+PT2003,Christopher,Clark,c.clark@company.com,HR Assistant,D60,2023-01-10,hourly,19.75,part-time
+PT2004,Amanda,White,a.white@company.com,Accounting Clerk,D50,2022-09-22,hourly,21.00,part-time
+PT2005,Kevin,Lewis,k.lewis@company.com,Sales Associate,D30,2023-02-28,hourly,20.50,part-time
+PT2006,Jessica,Walker,j.walker@company.com,Office Assistant,D70,2022-11-05,hourly,18.50,part-time
+PT2007,Matthew,Hall,m.hall@company.com,IT Support,D40,2022-08-12,hourly,24.00,part-time
+PT2008,Stephanie,Allen,s.allen@company.com,Social Media Intern,D20,2023-03-15,hourly,17.25,part-time
+PT2009,Ryan,Young,r.young@company.com,Data Entry Clerk,D50,2022-12-01,hourly,19.00,part-time
+PT2010,Megan,King,m.king@company.com,Customer Service Rep,D80,2022-06-20,hourly,20.00,part-time

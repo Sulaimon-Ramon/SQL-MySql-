@@ -1,0 +1,11 @@
+employee_id,first_name,last_name,position,department,salary,hire_date
+FT1001,James,Wilson,Marketing Manager,Marketing,75000,5/15/2020
+FT1002,Sarah,Johnson,Senior Developer,IT,92000,11/20/2019
+FT1003,Michael,Brown,HR Specialist,HR,68000,3/10/2021
+FT1004,Emily,Davis,Accountant,Finance,72000,8/22/2020
+FT1005,David,Lee,Sales Director,Sales,88000,6/5/2018
+FT1006,Jennifer,Martinez,Operations Manager,Operations,78000,1/12/2021
+FT1007,Robert,Garcia,IT Manager,IT,95000,9/30/2019
+FT1008,Maria,Rodriguez,Content Strategist,Marketing,65000,2/18/2022
+FT1009,Thomas,Anderson,Financial Analyst,Finance,71000,7/25/2021
+FT1010,Lisa,Thompson,Customer Service Manager,Support,69000,10/14/2020

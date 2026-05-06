@@ -1,0 +1,1 @@
+ select * from semester_1.employee2;

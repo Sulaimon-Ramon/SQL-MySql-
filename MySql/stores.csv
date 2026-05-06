@@ -1,0 +1,21 @@
+store_id,store_name,location,city,state,opening_date,square_feet,is_active
+1001,Flagship Store,123 Main Street,New York,NY,2015-06-15,12000,TRUE
+1002,Downtown Center,456 Oak Avenue,Los Angeles,CA,2017-03-22,8500,TRUE
+1003,Metro Plaza,789 Elm Boulevard,Chicago,IL,2018-11-05,9500,TRUE
+1004,City Center,321 Pine Road,Houston,TX,2016-09-18,7800,TRUE
+1005,Urban Outlet,654 Maple Lane,Philadelphia,PA,2019-02-14,6500,TRUE
+1006,Plaza Retail,987 Cedar Street,Phoenix,AZ,2020-07-30,7200,TRUE
+1007,Harbor Point,159 Birch Court,San Antonio,TX,2017-05-10,8800,TRUE
+1008,Coastal Mall,753 Spruce Drive,San Diego,CA,2018-08-12,10500,TRUE
+1009,Parkside Shop,246 Willow Way,Dallas,TX,2019-04-05,6900,TRUE
+1010,Tech District,369 Redwood Avenue,San Jose,CA,2021-01-25,8200,TRUE
+1011,Riverside,582 Magnolia Road,Austin,TX,2016-12-08,7400,FALSE
+1012,Summit View,417 Sycamore Lane,Jacksonville,FL,2017-09-17,9100,TRUE
+1013,Valley Center,831 Ash Street,Fort Worth,TX,2018-06-19,7700,TRUE
+1014,Hillside Mall,624 Poplar Avenue,Columbus,OH,2019-11-11,11500,TRUE
+1015,North Park,953 Juniper Circle,Charlotte,NC,2020-03-09,8300,TRUE
+1016,Bay Area,286 Palm Boulevard,San Francisco,CA,2015-08-21,12500,TRUE
+1017,Capital Store,719 Olive Street,Indianapolis,IN,2017-07-07,6800,TRUE
+1018,Pacific Outlet,352 Sequoia Road,Seattle,WA,2018-04-13,10200,TRUE
+1019,Mountain View,468 Fir Lane,Denver,CO,2019-09-28,8900,TRUE
+1020,Metroplex,593 Cypress Avenue,Washington,DC,2021-02-15,9600,TRUE

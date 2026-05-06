@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,join_date,city,state,total_spent
+1001,John,Smith,john.smith@email.com,555-123-4567,2022-01-15,New York,NY,450.00
+1002,Emily,Johnson,emily.j@email.com,555-234-5678,2022-02-20,Los Angeles,CA,320.75
+1003,Michael,Brown,michael.b@email.com,555-345-6789,2022-03-10,Chicago,IL,780.50
+1004,Sarah,Davis,sarah.d@email.com,555-456-7890,2022-01-05,Houston,TX,125.00
+1005,David,Wilson,david.w@email.com,555-567-8901,2022-04-18,Philadelphia,PA,950.25
+1006,Jennifer,Lee,jennifer.l@email.com,555-678-9012,2022-05-22,Phoenix,AZ,275.50
+1007,Robert,Garcia,robert.g@email.com,555-789-0123,2022-06-30,San Antonio,TX,420.00
+1008,Maria,Rodriguez,maria.r@email.com,555-890-1234,2022-07-12,San Diego,CA,610.75
+1009,James,Martinez,james.m@email.com,555-901-2345,2022-08-05,Dallas,TX,330.25
+1010,Lisa,Anderson,lisa.a@email.com,555-012-3456,2022-09-19,San Jose,CA,740.00
+1011,Thomas,Taylor,thomas.t@email.com,555-123-4500,2022-10-08,Austin,TX,180.50
+1012,Patricia,Thomas,patricia.t@email.com,555-234-5601,2022-11-15,Jacksonville,FL,290.00
+1013,Christopher,Hernandez,chris.h@email.com,555-345-6702,2022-12-03,Fort Worth,TX,520.75
+1014,Margaret,Moore,margaret.m@email.com,555-456-7803,2023-01-09,Columbus,OH,150.25
+1015,Daniel,Martin,daniel.m@email.com,555-567-8904,2023-02-14,Charlotte,NC,670.50
+1016,Jessica,Jackson,jessica.j@email.com,555-678-9015,2023-03-21,San Francisco,CA,830.00
+1017,Matthew,White,matthew.w@email.com,555-789-0126,2023-04-05,Indianapolis,IN,210.75
+1018,Amanda,Harris,amanda.h@email.com,555-890-1237,2023-05-17,Seattle,WA,490.25
+1019,Kevin,Clark,kevin.c@email.com,555-901-2348,2023-06-29,Denver,CO,360.00
+1020,Stephanie,Lewis,stephanie.l@email.com,555-012-3459,2023-07-11,Washington,DC,575.50

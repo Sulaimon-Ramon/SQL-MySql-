@@ -1,0 +1,7 @@
+order_id,customer_id,product_id,order_date,quantity,unit_price,status
+1001,201,301,2023-01-15,2,25.99,Shipped
+1002,202,302,2023-01-18,1,19.99,Processing
+1003,203,301,2023-01-20,3,25.99,Delivered
+1004,201,303,2023-02-05,1,49.99,Shipped
+1005,204,302,2023-02-10,2,19.99,Cancelled
+1006,202,301,2023-02-15,1,25.99,Delivered

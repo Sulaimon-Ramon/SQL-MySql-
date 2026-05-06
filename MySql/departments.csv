@@ -1,0 +1,21 @@
+dept_id,dept_name,location,manager_id,budget,established_year
+D10,Executive,Floor 10,FT1005,2500000,2010
+D20,Marketing,Floor 9,FT1001,1200000,2012
+D30,Sales,Floor 8,FT1005,1800000,2011
+D40,IT,Floor 7,FT1007,2000000,2013
+D50,Finance,Floor 6,FT1004,1500000,2012
+D60,Human Resources,Floor 5,FT1003,900000,2014
+D70,Operations,Floor 4,FT1006,1100000,2015
+D80,Customer Support,Floor 3,FT1010,800000,2016
+D90,Research & Development,Floor 2,FT1002,1700000,2017
+D100,Legal,Floor 1,FT1008,750000,2018
+D110,Procurement,Floor 2,FT1009,950000,2019
+D120,Quality Assurance,Floor 3,FT1007,850000,2020
+D130,Public Relations,Floor 4,FT1001,700000,2021
+D140,Training,Floor 5,FT1003,600000,2018
+D150,Facilities,Floor 1,FT1006,500000,2019
+D160,Design,Floor 6,FT1002,950000,2020
+D170,Security,Floor 1,FT1007,650000,2021
+D180,Analytics,Floor 7,FT1004,1100000,2022
+D190,International,Floor 8,FT1005,1300000,2022
+D200,Innovation Lab,Floor 10,FT1002,900000,2023

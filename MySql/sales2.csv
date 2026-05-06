@@ -1,0 +1,11 @@
+Month,Sales,Advertising,Region,Product
+Jan,5000,1000,North,Widget A
+Feb,5500,1200,North,Widget B
+Mar,6200,1500,South,Widget A
+Apr,5800,1100,South,Widget B
+May,7100,1800,East,Widget A
+Jun,6500,1600,East,Widget B
+Jul,8000,2000,West,Widget A
+Aug,7500,1900,West,Widget B
+Sep,8200,2100,North,Widget A
+Oct,7800,1950,South,Widget B
